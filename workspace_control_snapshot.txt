@@ -1,0 +1,17 @@
+uid=1_0 RootWebArea "GridForge" url="http://localhost:3000/"
+  uid=1_1 main
+    uid=1_2 StaticText "MS Appliances secure access"
+    uid=1_3 heading "Sign in to run sales, service, and returns for MS Appliances." level="1"
+    uid=1_4 StaticText "This workspace supports sales pipeline tracking, customer service, RA, RFC, and damage allowance operations for a single internal team."
+    uid=1_5 heading "Email And Password Login" level="3"
+    uid=1_6 StaticText "Sign in with your internal team credentials. MFA is disabled for this setup."
+    uid=1_7 StaticText "Work email"
+    uid=1_8 textbox "Work email" required
+    uid=1_9 StaticText "Password"
+    uid=1_10 textbox "Password" required
+    uid=1_11 button "Toggle password visibility"
+    uid=1_12 button "Sign in"
+    uid=1_13 link "Forgot password?" url="http://localhost:3000/forgot-password"
+      uid=1_14 StaticText "Forgot password?"
+  uid=1_15 button "Open Next.js Dev Tools" expandable haspopup="menu"
+  uid=1_16 alert atomic live="assertive" relevant="additions text"

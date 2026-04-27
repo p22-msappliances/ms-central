@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f6f3;
+  --foreground: #122117;
+  --muted: #deeadf;
+  --muted-foreground: #506455;
+  --card: rgba(255, 255, 255, 0.82);
+  --card-foreground: #132318;
+  --border: rgba(19, 35, 24, 0.12);
+  --input: rgba(255, 255, 255, 0.7);
+  --primary: #1e7a46;
+  --primary-foreground: #eff7ef;
+  --secondary: #0e5a63;
+  --secondary-foreground: #eef9fa;
+  --accent: #d8ebd5;
+  --accent-foreground: #15311c;
+  --ring: rgba(30, 122, 70, 0.35);
+  --danger: #cc5f3a;
+  --radius: 1.1rem;
+  --shadow-lg: 0 24px 80px rgba(12, 27, 18, 0.12);
+  --shadow-md: 0 12px 36px rgba(12, 27, 18, 0.1);
+  --grid-line: rgba(19, 35, 24, 0.08);
+}
+
+.dark {
+  --background: #0b1511;
+  --foreground: #ecf7ee;
+  --muted: #13231c;
+  --muted-foreground: #92a59a;
+  --card: rgba(15, 26, 20, 0.86);
+  --card-foreground: #eef9f1;
+  --border: rgba(236, 247, 238, 0.12);
+  --input: rgba(18, 34, 26, 0.86);
+  --primary: #62c680;
+  --primary-foreground: #08110c;
+  --secondary: #3ab7c3;
+  --secondary-foreground: #071113;
+  --accent: #173127;
+  --accent-foreground: #daf5df;
+  --ring: rgba(98, 198, 128, 0.32);
+  --danger: #f08d66;
+  --grid-line: rgba(236, 247, 238, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-heading);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-heading:
+    "Aptos", "Segoe UI Variable Display", "Segoe UI", "Trebuchet MS", sans-serif;
+  --font-mono:
+    "Cascadia Code", "SFMono-Regular", "Consolas", "Liberation Mono", monospace;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(95, 182, 126, 0.18), transparent 32%),
+    radial-gradient(circle at top right, rgba(58, 183, 195, 0.14), transparent 28%),
+    var(--background);
+}
+
+body {
+  min-height: 100vh;
+  background: transparent;
+  color: var(--foreground);
+  font-family: var(--font-heading), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 26%, transparent);
+}
+
+/* Premium Card Styles for Glassmorphism */
+.premium-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(30px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius); /* Using the existing variable for consistency */
+}
+
+/* Adjust dark mode for premium-card */
+.dark .premium-card {
+  background: rgba(15, 26, 20, 0.86); /* Darker background for dark mode */
+  border-color: rgba(236, 247, 238, 0.12); /* Slightly lighter border in dark mode */
+}

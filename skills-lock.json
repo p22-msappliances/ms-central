@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "mantine-ui": {
+      "source": "ericbsantana/llm-skills",
+      "sourceType": "github",
+      "computedHash": "ccb64fa07bf10058e27670486bb17ba3398f0f78cf9f59d26f1a01a042befd72"
+    }
+  }
+}
